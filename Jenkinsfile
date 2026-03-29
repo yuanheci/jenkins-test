@@ -32,7 +32,7 @@ pipeline {
                     agent {
                         docker {
                             reuseNode true
-                            image 'ubuntu'
+                            image 'docker.1ms.run/ubuntu'
                         }
                     }
                     steps {
